@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@babel/core": "7.29.13",
-    "@babel/runtime": "7.29.14",
+    "@babel/runtime": "7.29.15",
     "@types/lodash": "4.17.27",
     "@types/react": "19.3.0",
     "metro-react-native-babel-preset": "0.77.0",
