@@ -35,7 +35,7 @@
     "@babel/core": "7.29.13",
     "@babel/runtime": "7.29.15",
     "@types/lodash": "4.17.27",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "metro-react-native-babel-preset": "0.77.0",
     "ts-node": "^10.9.2",
     "typescript": "6.0.3",
