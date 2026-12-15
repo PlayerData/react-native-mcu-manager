@@ -28,7 +28,7 @@
     "eslint-plugin-prettier": "5.5.7",
     "husky": "9.1.7",
     "prettier": "3.9.10",
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.1"
   },
   "resolutions": {
     "expo": ">= 57.0.0",
